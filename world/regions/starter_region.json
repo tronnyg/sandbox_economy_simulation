@@ -1,0 +1,84 @@
+{
+	"name": "Starter Region",
+	"max_players": 1000,
+	"patches": [
+		{
+			"patch_id": "deep_iron_lode_patch_1",
+			"name": "Deep Iron Lode Alpha",
+			"resource_type": "deep_iron_lode",
+			"max_amount": 2400,
+			"current_amount": 2150,
+			"gather_time": 5,
+			"switch_cost": 3,
+			"value": 9,
+			"region_modifier": 1.0
+		},
+		{
+			"patch_id": "brushwood_patch_1",
+			"name": "Brushwood Flats",
+			"resource_type": "brushwood",
+			"max_amount": 28000,
+			"current_amount": 25500,
+			"gather_time": 1,
+			"switch_cost": 3,
+			"value": 1,
+			"region_modifier": 1.0
+		},
+		{
+			"patch_id": "river_fish_patch_1",
+			"name": "River Fish Bend",
+			"resource_type": "river_fish",
+			"max_amount": 9000,
+			"current_amount": 7200,
+			"gather_time": 1,
+			"switch_cost": 3,
+			"value": 4,
+			"region_modifier": 1.0
+		},
+		{
+			"patch_id": "amber_crystal_patch_1",
+			"name": "Crystal Fault Pocket",
+			"resource_type": "amber_crystal",
+			"max_amount": 900,
+			"current_amount": 780,
+			"gather_time": 3,
+			"switch_cost": 3,
+			"value": 8,
+			"region_modifier": 1.0
+		},
+		{
+			"patch_id": "ancient_relic_patch_1",
+			"name": "Relic Vault Delta",
+			"resource_type": "ancient_relic",
+			"max_amount": 120,
+			"current_amount": 28,
+			"gather_time": 5,
+			"switch_cost": 3,
+			"value": 10,
+			"region_modifier": 1.0
+		},
+		{
+			"patch_id": "peat_fiber_patch_1",
+			"name": "Peat Basin South",
+			"resource_type": "peat_fiber",
+			"max_amount": 70000,
+			"current_amount": 62000,
+			"max_gather_fraction": 0.003,
+			"gather_time": 1,
+			"switch_cost": 3,
+			"value": 2,
+			"region_modifier": 1.0
+		},
+		{
+			"patch_id": "river_fish_patch_2",
+			"name": "River Fish Estuary",
+			"resource_type": "river_fish",
+			"max_amount": 9500,
+			"current_amount": 3600,
+			"gather_time": 1,
+			"switch_cost": 3,
+			"value": 4,
+			"region_modifier": 1.0
+		}
+	]
+}

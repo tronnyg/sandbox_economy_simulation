@@ -1,0 +1,62 @@
+{
+	"deep_iron_lode": {
+		"name": "Deep Iron Lode",
+		"min_amount": 900,
+		"max_amount": 2600,
+		"respawnable": true,
+		"max_gather_fraction": 0.012,
+		"gather_time": 4,
+		"value": 8,
+		"switch_cost": 4
+	},
+	"brushwood": {
+		"name": "Brushwood",
+		"min_amount": 15000,
+		"max_amount": 32000,
+		"respawnable": true,
+		"max_gather_fraction": 0.06,
+		"gather_time": 1,
+		"value": 1,
+		"switch_cost": 0
+	},
+	"river_fish": {
+		"name": "River Fish",
+		"min_amount": 4500,
+		"max_amount": 10000,
+		"respawnable": true,
+		"max_gather_fraction": 0.03,
+		"gather_time": 2,
+		"value": 4,
+		"switch_cost": 1
+	},
+	"amber_crystal": {
+		"name": "Amber Crystal",
+		"min_amount": 250,
+		"max_amount": 1200,
+		"respawnable": true,
+		"max_gather_fraction": 0.02,
+		"gather_time": 3,
+		"value": 8,
+		"switch_cost": 2
+	},
+	"ancient_relic": {
+		"name": "Ancient Relic",
+		"min_amount": 20,
+		"max_amount": 180,
+		"respawnable": true,
+		"max_gather_fraction": 0.01,
+		"gather_time": 5,
+		"value": 10,
+		"switch_cost": 5
+	},
+	"peat_fiber": {
+		"name": "Peat Fiber",
+		"min_amount": 25000,
+		"max_amount": 80000,
+		"respawnable": true,
+		"max_gather_fraction": 0.004,
+		"gather_time": 2,
+		"value": 2,
+		"switch_cost": 1
+	}
+}
